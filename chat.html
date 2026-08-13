@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genesis AI — Chat</title>
+  <link rel="stylesheet" href="chat.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('genesis-theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="chat-app">
+  <!-- Background glow blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-purple"></span>
+  </div>
+
+  <div class="grid-floor" aria-hidden="true"></div>
+  <div class="stars stars-1" aria-hidden="true"></div>
+  <div class="stars stars-2" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ===== Sidebar ===== -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <div class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Genesis<span class="logo-accent">AI</span></span>
+      </div>
+      <button class="new-chat-btn">
+        <span class="nc-icon">+</span> New chat
+      </button>
+    </div>
+
+    <div class="sidebar-search">
+      <span class="search-icon">⌕</span>
+      <input type="text" placeholder="Search conversations" />
+    </div>
+
+    <div class="sidebar-section">
+      <p class="sidebar-label">Today</p>
+      <ul class="chat-list" id="today-chats"></ul>
+    </div>
+
+    <div class="sidebar-section">
+      <p class="sidebar-label">Previous 7 days</p>
+      <ul class="chat-list" id="past-chats"></ul>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="user-row">
+        <span class="user-avatar">V</span>
+        <div class="user-meta">
+          <p class="user-name">Visitor</p>
+          <p class="user-plan">Free plan</p>
+        </div>
+        <span class="settings-icon">⚙</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== Chat panel ===== -->
+  <div class="chat-panel">
+    <!-- Top bar -->
+    <header class="chat-nav">
+      <div class="nav-left">
+        <a href="index.html" class="back-link">← Home</a>
+        <div class="model-badge">
+          <span class="model-dot"></span>
+          Genesis <span class="model-version">v2</span>
+          <span class="model-chev">▾</span>
+        </div>
+      </div>
+      <div class="nav-right">
+        <span class="status-badge"><span class="status-dot"></span> Online</span>
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+        <button class="icon-btn" title="More options">⋯</button>
+      </div>
+    </header>
+
+    <!-- Messages -->
+    <main class="chat-main">
+      <div class="messages" id="messages">
+        <div class="empty-state">
+          <div class="empty-icon">✦</div>
+          <h2 class="empty-title">How can I help you today?</h2>
+          <p class="empty-subtitle">Ask a question and Genesis AI will respond instantly.</p>
+
+          <div class="suggestion-chips">
+            <span class="chip chip-red">⚡ Explain a concept simply</span>
+            <span class="chip chip-blue">✍️ Help me write something</span>
+            <span class="chip chip-pink">💡 Brainstorm ideas</span>
+            <span class="chip chip-purple">📚 Summarize a text</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Input area -->
+    <div class="chat-input-area">
+      <div class="input-box">
+        <button class="tool-btn" title="Attach file">📎</button>
+        <textarea
+          class="prompt-input"
+          placeholder="Type your question here..."
+          rows="1"
+        ></textarea>
+        <button class="tool-btn" title="Voice input">🎤</button>
+        <button class="send-btn" title="Send message">
+          <span class="send-icon">➤</span>
+        </button>
+      </div>
+      <p class="disclaimer">Genesis AI can make mistakes. Please verify important information.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

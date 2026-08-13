@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Genesis AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('genesis-theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Background glow blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-purple"></span>
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-red"></span>
+  </div>
+
+  <div class="grid-floor" aria-hidden="true"></div>
+  <div class="stars stars-1" aria-hidden="true"></div>
+  <div class="stars stars-2" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Genesis<span class="logo-accent">AI</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how" class="nav-link">How it works</a>
+        <a href="#uses" class="nav-link">Use cases</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+        <a href="chat.html" class="nav-cta">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="chat">
+    <div class="hero-inner">
+      <span class="badge">✨ The smartest AI assistant is here</span>
+      <h1 class="hero-title">
+        Ask anything.<br />
+        <span class="gradient-text">Genesis AI</span> answers.
+      </h1>
+      <p class="hero-subtitle">
+        A friendly, powerful assistant that helps you think, write, learn and
+        create — all in one place. Just type and go.
+      </p>
+
+      <div class="hero-input-wrap">
+        <div class="input-box">
+          <textarea
+            class="prompt-input"
+            placeholder="Try asking: &quot;What is machine learning?&quot;"
+            rows="1"
+          ></textarea>
+          <button class="send-btn" title="Send message">
+            <span class="send-icon">➤</span>
+          </button>
+        </div>
+      </div>
+
+      <a href="chat.html" class="start-btn" id="startBtn">Get Started <span>→</span></a>
+
+      <div class="hero-note">
+        <span class="dot"></span> Free to use &nbsp;·&nbsp; No sign-up required
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-value">10M+</span>
+          <span class="stat-label">Questions answered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">4.9<span class="stat-star">★</span></span>
+          <span class="stat-label">Average rating</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">50+</span>
+          <span class="stat-label">Languages supported</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">24/7</span>
+          <span class="stat-label">Always available</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Feature strip ===== -->
+  <section class="strip">
+    <div class="strip-inner">
+      <span class="strip-item"><i class="c-dot dot-red"></i>Instant answers</span>
+      <span class="strip-item"><i class="c-dot dot-blue"></i>Writing help</span>
+      <span class="strip-item"><i class="c-dot dot-pink"></i>Creative ideas</span>
+      <span class="strip-item"><i class="c-dot dot-purple"></i>Learning &amp; study</span>
+      <span class="strip-item"><i class="c-dot dot-red"></i>Coding support</span>
+      <span class="strip-item"><i class="c-dot dot-blue"></i>Translation</span>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="features" id="features">
+    <div class="section-head">
+      <span class="section-eyebrow">Features</span>
+      <h2 class="section-title">Why choose <span class="gradient-text">Genesis AI</span>?</h2>
+      <p class="section-subtitle">Everything you need in one simple, powerful assistant.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <span class="feature-icon icon-red">⚡</span>
+        <h3 class="feature-title">Instant answers</h3>
+        <p class="feature-text">Get clear, accurate answers to your questions in seconds, any time of day.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-blue">🧠</span>
+        <h3 class="feature-title">Truly understands</h3>
+        <p class="feature-text">Grasps context and follows your conversation naturally, just like a real person.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-pink">✍️</span>
+        <h3 class="feature-title">Writing partner</h3>
+        <p class="feature-text">Drafts, edits, and polishes emails, essays, posts and everything in between.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-purple">💡</span>
+        <h3 class="feature-title">Creative ideas</h3>
+        <p class="feature-text">Brainstorm names, stories, projects and plans with fresh, original thinking.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-blue">🎯</span>
+        <h3 class="feature-title">Effortless to use</h3>
+        <p class="feature-text">No setup, no learning curve. Just type a question and you're off.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-red">🔒</span>
+        <h3 class="feature-title">Private &amp; secure</h3>
+        <p class="feature-text">Your conversations stay yours. Built with privacy in mind from day one.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-pink">🌍</span>
+        <h3 class="feature-title">Speaks your language</h3>
+        <p class="feature-text">Understands and responds in 50+ languages, so everyone feels at home.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-purple">📚</span>
+        <h3 class="feature-title">Deep knowledge</h3>
+        <p class="feature-text">Trained on a broad range of topics — from science to storytelling.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon icon-red">🚀</span>
+        <h3 class="feature-title">Always improving</h3>
+        <p class="feature-text">Constant updates mean Genesis AI gets smarter and faster over time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="how" id="how">
+    <div class="section-head">
+      <span class="section-eyebrow">How it works</span>
+      <h2 class="section-title">Three simple steps</h2>
+      <p class="section-subtitle">From question to answer in seconds.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number num-red">1</div>
+        <h3 class="step-title">Type your question</h3>
+        <p class="step-text">Ask anything — big or small, simple or complex.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number num-blue">2</div>
+        <h3 class="step-title">Genesis understands</h3>
+        <p class="step-text">It reads your words and figures out exactly what you need.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-number num-purple">3</div>
+        <h3 class="step-title">Get your answer</h3>
+        <p class="step-text">Receive a helpful, clear response — instantly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Use cases ===== -->
+  <section class="uses" id="uses">
+    <div class="section-head">
+      <span class="section-eyebrow">Use cases</span>
+      <h2 class="section-title">Built for <span class="gradient-text">everything</span></h2>
+      <p class="section-subtitle">One assistant for all your daily needs.</p>
+    </div>
+
+    <div class="use-grid">
+      <div class="use-card"><span class="use-icon">📝</span><h4>Writing &amp; editing</h4><p>Emails, essays, posts and more.</p></div>
+      <div class="use-card"><span class="use-icon">🎓</span><h4>Learning &amp; study</h4><p>Explain anything, simply.</p></div>
+      <div class="use-card"><span class="use-icon">💻</span><h4>Coding &amp; tech</h4><p>Debug, explain and write code.</p></div>
+      <div class="use-card"><span class="use-icon">🎨</span><h4>Creative projects</h4><p>Brainstorm fresh ideas.</p></div>
+      <div class="use-card"><span class="use-icon">🌍</span><h4>Translation</h4><p>Understand any language.</p></div>
+      <div class="use-card"><span class="use-icon">💬</span><h4>Everyday questions</h4><p>Quick answers, anytime.</p></div>
+      <div class="use-card"><span class="use-icon">📊</span><h4>Research &amp; summaries</h4><p>Condense long texts fast.</p></div>
+      <div class="use-card"><span class="use-icon">🚀</span><h4>Planning &amp; ideas</h4><p>Turn thoughts into plans.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head">
+      <span class="section-eyebrow">Reviews</span>
+      <h2 class="section-title">Loved by <span class="gradient-text">millions</span></h2>
+      <p class="section-subtitle">Here's what people are saying about Genesis AI.</p>
+    </div>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Genesis AI has completely changed how I work. I use it every single day for writing and research."</p>
+        <div class="testimonial-person">
+          <span class="person-avatar av-red">A</span>
+          <div>
+            <p class="person-name">Ariana K.</p>
+            <p class="person-role">Content Writer</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The answers are fast and surprisingly accurate. It feels like talking to a real expert."</p>
+        <div class="testimonial-person">
+          <span class="person-avatar av-blue">M</span>
+          <div>
+            <p class="person-name">Marcus L.</p>
+            <p class="person-role">Software Engineer</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I use it to explain tough concepts to my students. It makes learning so much easier."</p>
+        <div class="testimonial-person">
+          <span class="person-avatar av-purple">S</span>
+          <div>
+            <p class="person-name">Sofia T.</p>
+            <p class="person-role">Teacher</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq">
+    <div class="section-head">
+      <span class="section-eyebrow">FAQ</span>
+      <h2 class="section-title">Frequently asked <span class="gradient-text">questions</span></h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What is Genesis AI?</summary>
+        <p>Genesis AI is a smart assistant that answers questions, helps with writing, learning, coding and creative work — all through a simple chat.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is Genesis AI free to use?</summary>
+        <p>Yes! Genesis AI is free to use with no sign-up required. Just open the page and start asking questions.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What can I ask Genesis AI?</summary>
+        <p>Anything — from simple everyday questions to complex topics like science, coding, history, writing and more.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is my data private?</summary>
+        <p>Yes. Your conversations stay yours. Genesis AI is built with privacy and security in mind.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How accurate are the answers?</summary>
+        <p>Genesis AI is highly capable, but like all AI it can occasionally make mistakes. Always verify important information.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section class="pricing" id="pricing">
+    <div class="section-head">
+      <span class="section-eyebrow">Pricing</span>
+      <h2 class="section-title">Simple, honest <span class="gradient-text">pricing</span></h2>
+      <p class="section-subtitle">Start free. Upgrade when you need more.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3 class="price-name">Free</h3>
+        <p class="price-amount">$0</p>
+        <p class="price-period">forever</p>
+        <ul class="price-features">
+          <li>Unlimited basic questions</li>
+          <li>Standard response speed</li>
+          <li>50+ languages</li>
+          <li>Community support</li>
+        </ul>
+        <a href="chat.html" class="price-btn">Get Started</a>
+      </div>
+      <div class="price-card featured">
+        <span class="price-badge">Most popular</span>
+        <h3 class="price-name">Pro</h3>
+        <p class="price-amount">$12</p>
+        <p class="price-period">per month</p>
+        <ul class="price-features">
+          <li>Everything in Free</li>
+          <li>Faster responses</li>
+          <li>Advanced features</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="chat.html" class="price-btn">Start Pro</a>
+      </div>
+      <div class="price-card">
+        <h3 class="price-name">Business</h3>
+        <p class="price-amount">$49</p>
+        <p class="price-period">per month</p>
+        <ul class="price-features">
+          <li>Everything in Pro</li>
+          <li>Team collaboration</li>
+          <li>Custom integrations</li>
+          <li>Dedicated support</li>
+        </ul>
+        <a href="chat.html" class="price-btn">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta" id="cta">
+    <div class="cta-box">
+      <h2 class="cta-title">Ready to get started?</h2>
+      <p class="cta-subtitle">Join the conversation and see what Genesis AI can do for you.</p>
+      <a href="chat.html" class="cta-btn">Start chatting <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text">Genesis<span class="logo-accent">AI</span></span>
+        </div>
+        <p class="footer-tagline">Your smart AI assistant, always ready to help.</p>
+        <div class="social-row">
+          <a href="#" class="social" aria-label="X">𝕏</a>
+          <a href="#" class="social" aria-label="GitHub">◉</a>
+          <a href="#" class="social" aria-label="LinkedIn">in</a>
+          <a href="#" class="social" aria-label="Instagram">◎</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#uses">Use cases</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#">Help center</a>
+        <a href="#">Documentation</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h4>Stay updated</h4>
+        <p class="newsletter-text">Get the latest Genesis AI news in your inbox.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email" />
+          <button type="submit">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Genesis AI. All rights reserved. &nbsp;·&nbsp; AI can make mistakes — please verify important information.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
